@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "lifeline.crisisapp",
+      "sha256_cert_fingerprints": [
+        "6E:38:02:83:4C:58:79:D6:A8:8A:B2:14:38:46:2F:1F:74:15:F4:3A:26:48:10:94:E5:19:F4:FB:60:95:4A:A7",
+        "90:0B:56:2C:51:83:3C:C9:2F:7A:A6:D0:0E:87:8C:1E:74:EF:46:79:FB:FC:6B:6D:D2:D4:0E:BA:1D:10:87:9C",
+        "E1:9A:1D:C2:E6:37:A5:67:B8:7E:56:E1:0F:E1:56:5F:E0:06:E4:4A:5F:12:38:62:B5:2D:01:F6:5A:7C:74:06"
+      ]
+    }
+  }
+]
